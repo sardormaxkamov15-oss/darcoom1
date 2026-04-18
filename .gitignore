@@ -1,0 +1,9 @@
+.env
+__pycache__/
+node_modules/
+test_pytube.m4a
+*.pyc
+*.pyo
+venv/
+.venv/
+db.json
